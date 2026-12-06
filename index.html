@@ -1,97 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sample Portal – Home</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMO Citizen Grievance & Outreach Portal | Government of West Bengal</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<div class="topbar">
-  <div class="wrap">
-    <a href="#main" class="skip">Skip to main content</a>
-    <div class="tools">
-      <button data-fs="-1" aria-label="Decrease text size">A-</button>
-      <button data-fs="0" aria-label="Normal text size">A</button>
-      <button data-fs="1" aria-label="Increase text size">A+</button>
-      <button id="contrast" aria-label="Toggle high contrast">◐</button>
-      <select aria-label="Language"><option>English</option><option>বাংলা</option></select>
+  <!-- Top Accessibility & Language Bar -->
+  <div class="top-utility-bar">
+    <div class="container utility-flex">
+      <span>Government of West Bengal | Chief Minister's Office</span>
+      <div class="utility-controls">
+        <button id="font-dec" aria-label="Decrease font size">A-</button>
+        <button id="font-reset" aria-label="Reset font size">A</button>
+        <button id="font-inc" aria-label="Increase font size">A+</button>
+        <button id="lang-toggle" class="lang-btn">বাংলা / English</button>
+      </div>
     </div>
   </div>
-</div>
 
-<header class="head">
-  <div class="wrap head-in">
-    <a class="brand" href="#"><img src="images/logo.svg" alt="Logo"><span><b>Your Organisation Name</b><small>Tagline goes here</small></span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
-  </div>
-  <nav id="nav" class="nav">
-    <div class="wrap">
-      <a href="#" class="on">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#stats">Achievements</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="brand">
+        <div class="emblem-circle" aria-hidden="true">WB</div>
+        <div>
+          <h1 data-i18n="portalTitle">CMO Public Grievance &amp; Outreach Portal</h1>
+          <p data-i18n="portalSubtitle">Direct Citizen Connect &amp; Redressal System</p>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#lodge" data-i18n="navLodge">Lodge Grievance</a>
+        <a href="#track" data-i18n="navTrack">Track Status</a>
+        <a href="#helpline" data-i18n="navHelpline">Helpline</a>
+      </nav>
     </div>
-  </nav>
-</header>
+  </header>
 
-<div class="ticker"><div class="wrap">
-  <span class="tag">Latest</span>
-  <div class="marq"><div class="track" id="track">
-    <span>New registration window opens next Monday</span><span>Community meeting scheduled for the 15th</span><span>Helpline now available 24×7</span>
-  </div></div>
-  <button id="pp" aria-label="Pause ticker">❚❚</button>
-</div></div>
-
-<main id="main">
-  <section class="hero" aria-label="Highlights">
-    <div class="slides">
-      <figure class="slide on" style="background-image:url(images/slide1.svg)"><figcaption><h2>Welcome to Your Portal</h2><p>One line describing the main purpose of this site.</p><a class="btn" href="#services">Explore services</a></figcaption></figure>
-      <figure class="slide" style="background-image:url(images/slide2.svg)"><figcaption><h2>Serving the Community</h2><p>Short supporting message for the second highlight.</p><a class="btn" href="#about">Learn more</a></figcaption></figure>
-      <figure class="slide" style="background-image:url(images/slide3.svg)"><figcaption><h2>Stay Informed</h2><p>Short supporting message for the third highlight.</p><a class="btn" href="#contact">Get in touch</a></figcaption></figure>
-    </div>
-    <button class="arrow l" aria-label="Previous">‹</button><button class="arrow r" aria-label="Next">›</button>
-    <div class="dots"></div>
-  </section>
-
-  <section id="about" class="sec wrap two">
-    <div><h2>About Us</h2><p>Replace this with a short introduction to your organisation, its mission, and who it serves.</p><p>Add a second paragraph with history or key facts.</p><a class="btn dark" href="#">Read more</a></div>
-    <div class="msg"><img src="images/icon1.svg" alt=""><h3>Message from the Head</h3><p>“A short welcome quote goes here.”</p><b>— Name, Designation</b></div>
-  </section>
-
-  <section id="services" class="sec alt"><div class="wrap">
-    <h2>Services &amp; Programmes</h2>
-    <div class="cards">
-      <a class="card" href="#"><img src="images/icon1.svg" alt=""><h3>Service One</h3><p>One-line description.</p></a>
-      <a class="card" href="#"><img src="images/icon2.svg" alt=""><h3>Service Two</h3><p>One-line description.</p></a>
-      <a class="card" href="#"><img src="images/icon3.svg" alt=""><h3>Service Three</h3><p>One-line description.</p></a>
-      <a class="card" href="#"><img src="images/icon4.svg" alt=""><h3>Service Four</h3><p>One-line description.</p></a>
-    </div>
-  </div></section>
-
-  <section id="stats" class="sec stats"><div class="wrap">
-    <div><b data-to="1200">0</b><span>Beneficiaries</span></div>
-    <div><b data-to="48">0</b><span>Programmes</span></div>
-    <div><b data-to="25">0</b><span>Locations</span></div>
-    <div><b data-to="12">0</b><span>Years of service</span></div>
-  </div></section>
-
-  <section id="gallery" class="sec wrap">
-    <h2>Gallery</h2>
-    <div class="grid">
-      <button style="background-image:url(images/slide1.svg)" aria-label="Open image 1"></button>
-      <button style="background-image:url(images/slide2.svg)" aria-label="Open image 2"></button>
-      <button style="background-image:url(images/slide3.svg)" aria-label="Open image 3"></button>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge" data-i18n="heroBadge">Citizen-Centric Governance</span>
+        <h2 data-i18n="heroHeading">Your Voice, Directly Heard by the Chief Minister's Office</h2>
+        <p data-i18n="heroDesc">
+          Register your grievances, request public welfare assistance, or track the real-time resolution status of your submitted applications from anywhere.
+        </p>
+        <div class="hero-actions">
+          <a href="#lodge" class="btn btn-primary" data-i18n="btnRegister">Register a Grievance</a>
+          <a href="#track" class="btn btn-outline" data-i18n="btnTrack">Track Application</a>
+        </div>
+        <div class="helpline-pill">
+          <strong data-i18n="tollFreeLabel">Toll-Free Helpline:</strong>
+          <a href="tel:9137091370">91370-91370</a> (Mon – Sat, 10:00 AM – 6:00 PM)
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="hero-banner.png" alt="Citizens connecting with government digital services" />
+      </div>
     </div>
   </section>
-</main>
 
-<footer id="contact" class="foot"><div class="wrap cols">
-  <div><h4>Contact</h4><p>Address line, City<br>Phone: 00000 00000<br>Email: info@example.com</p></div>
-  <div><h4>Quick links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a></div>
-  <div><h4>Follow</h4><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">Instagram</a></div>
-</div>
-<div class="copy">© <span id="yr"></span> Your Organisation Name. All rights reserved.</div></footer>
+  <!-- Key Metrics Strip -->
+  <section class="stats-strip" aria-label="Portal Statistics">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <span class="stat-number" data-target="1850000">0</span>
+        <span class="stat-label" data-i18n="statReceived">Grievances Received</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="1740000">0</span>
+        <span class="stat-label" data-i18n="statResolved">Successfully Resolved</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="23">0</span>
+        <span class="stat-label" data-i18n="statDistricts">Districts Covered</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="48">0</span>
+        <span class="stat-label" data-i18n="statDepts">Connected Departments</span>
+      </div>
+    </div>
+  </section>
 
-<div class="lb" id="lb" hidden><button aria-label="Close">×</button><div></div></div>
-<button id="top" aria-label="Back to top" hidden>↑</button>
-<script src="js/main.js"></script>
+  <!-- How It Works / Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <h3 class="section-title" data-i18n="howTitle">How Citizen Redressal Works</h3>
+      <div class="cards-grid">
+        <article class="info-card">
+          <div class="step-num">01</div>
+          <h4 data-i18n="step1Title">Submit Your Concern</h4>
+          <p data-i18n="step1Desc">Fill out the online grievance form with your district, category, and supporting details, or call the toll-free helpline.</p>
+        </article>
+        <article class="info-card">
+          <div class="step-num">02</div>
+          <h4 data-i18n="step2Title">Departmental Routing</h4>
+          <p data-i18n="step2Desc">Your application is assigned a unique Docket ID and routed automatically to the concerned state department or district magistrate.</p>
+        </article>
+        <article class="info-card">
+          <div class="step-num">03</div>
+          <h4 data-i18n="step3Title">Verification &amp; Resolution</h4>
+          <p data-i18n="step3Desc">Field officers verify the matter, take necessary action, and update the resolution report accessible via your Docket ID.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Grievance Submission & Tracking -->
+  <section id="lodge" class="section bg-light">
+    <div class="container forms-grid">
+      <!-- Lodge Form -->
+      <div class="panel">
+        <h3 data-i18n="formLodgeTitle">Lodge a New Grievance</h3>
+        <form id="grievance-form">
+          <div class="form-group">
+            <label for="citizen-name">Full Name *</label>
+            <input type="text" id="citizen-name" required placeholder="Enter your full name" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="mobile-no">Mobile Number *</label>
+              <input type="tel" id="mobile-no" pattern="[0-9]{10}" required placeholder="10-digit mobile number" />
+            </div>
+            <div class="form-group">
+              <label for="district">District *</label>
+              <select id="district" required>
+                <option value="">Select District</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Paschim Bardhaman">Paschim Bardhaman</option>
+                <option value="North 24 Parganas">North 24 Parganas</option>
+                <option value="South 24 Parganas">South 24 Parganas</option>
+                <option value="Howrah">Howrah</option>
+                <option value="Hooghly">Hooghly</option>
+                <option value="Darjeeling">Darjeeling</option>
+                <option value="Purba Medinipur">Purba Medinipur</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="category">Grievance Category *</label>
+            <select id="category" required>
+              <option value="">Select Category</option>
+              <option value="Social Welfare Schemes">Social Welfare Schemes</option>
+              <option value="Healthcare & Medical Aid">Healthcare &amp; Medical Aid</option>
+              <option value="Civic Infrastructure & Roads">Civic Infrastructure &amp; Roads</option>
+              <option value="Education & Scholarships">Education &amp; Scholarships</option>
+              <option value="Land & Revenue">Land &amp; Revenue</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="description">Grievance Details *</label>
+            <textarea id="description" rows="4" required placeholder="Describe your issue clearly..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Submit Grievance</button>
+        </form>
+        <div id="submit-feedback" class="feedback-box hidden" role="status"></div>
+      </div>
+
+      <!-- Track Form -->
+      <div id="track" class="panel">
+        <h3 data-i18n="formTrackTitle">Track Grievance Status</h3>
+        <p class="muted-text">Enter your Docket ID (e.g., <code>CMO-2026-84920</code>) or submit a new grievance on the left to generate one.</p>
+        <form id="track-form">
+          <div class="form-group">
+            <label for="docket-id">Docket Reference Number *</label>
+            <input type="text" id="docket-id" required placeholder="CMO-2026-XXXXX" />
+          </div>
+          <button type="submit" class="btn btn-secondary full-width">Check Status</button>
+        </form>
+        <div id="track-result" class="feedback-box hidden" role="status"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="helpline" class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>Chief Minister's Office, Government of West Bengal</strong>
+        <p>Nabanna, 325 Sarat Chatterjee Road, Shibpur, Howrah - 711102</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Privacy Policy</a>
+        <a href="#services">Terms of Use</a>
+        <a href="#helpline">Contact Helpdesk</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
