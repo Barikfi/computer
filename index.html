@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Portal – Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <a href="#main" class="skip">Skip to main content</a>
+    <div class="tools">
+      <button data-fs="-1" aria-label="Decrease text size">A-</button>
+      <button data-fs="0" aria-label="Normal text size">A</button>
+      <button data-fs="1" aria-label="Increase text size">A+</button>
+      <button id="contrast" aria-label="Toggle high contrast">◐</button>
+      <select aria-label="Language"><option>English</option><option>বাংলা</option></select>
+    </div>
+  </div>
+</div>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#"><img src="images/logo.svg" alt="Logo"><span><b>Your Organisation Name</b><small>Tagline goes here</small></span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+  <nav id="nav" class="nav">
+    <div class="wrap">
+      <a href="#" class="on">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#stats">Achievements</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<div class="ticker"><div class="wrap">
+  <span class="tag">Latest</span>
+  <div class="marq"><div class="track" id="track">
+    <span>New registration window opens next Monday</span><span>Community meeting scheduled for the 15th</span><span>Helpline now available 24×7</span>
+  </div></div>
+  <button id="pp" aria-label="Pause ticker">❚❚</button>
+</div></div>
+
+<main id="main">
+  <section class="hero" aria-label="Highlights">
+    <div class="slides">
+      <figure class="slide on" style="background-image:url(images/slide1.svg)"><figcaption><h2>Welcome to Your Portal</h2><p>One line describing the main purpose of this site.</p><a class="btn" href="#services">Explore services</a></figcaption></figure>
+      <figure class="slide" style="background-image:url(images/slide2.svg)"><figcaption><h2>Serving the Community</h2><p>Short supporting message for the second highlight.</p><a class="btn" href="#about">Learn more</a></figcaption></figure>
+      <figure class="slide" style="background-image:url(images/slide3.svg)"><figcaption><h2>Stay Informed</h2><p>Short supporting message for the third highlight.</p><a class="btn" href="#contact">Get in touch</a></figcaption></figure>
+    </div>
+    <button class="arrow l" aria-label="Previous">‹</button><button class="arrow r" aria-label="Next">›</button>
+    <div class="dots"></div>
+  </section>
+
+  <section id="about" class="sec wrap two">
+    <div><h2>About Us</h2><p>Replace this with a short introduction to your organisation, its mission, and who it serves.</p><p>Add a second paragraph with history or key facts.</p><a class="btn dark" href="#">Read more</a></div>
+    <div class="msg"><img src="images/icon1.svg" alt=""><h3>Message from the Head</h3><p>“A short welcome quote goes here.”</p><b>— Name, Designation</b></div>
+  </section>
+
+  <section id="services" class="sec alt"><div class="wrap">
+    <h2>Services &amp; Programmes</h2>
+    <div class="cards">
+      <a class="card" href="#"><img src="images/icon1.svg" alt=""><h3>Service One</h3><p>One-line description.</p></a>
+      <a class="card" href="#"><img src="images/icon2.svg" alt=""><h3>Service Two</h3><p>One-line description.</p></a>
+      <a class="card" href="#"><img src="images/icon3.svg" alt=""><h3>Service Three</h3><p>One-line description.</p></a>
+      <a class="card" href="#"><img src="images/icon4.svg" alt=""><h3>Service Four</h3><p>One-line description.</p></a>
+    </div>
+  </div></section>
+
+  <section id="stats" class="sec stats"><div class="wrap">
+    <div><b data-to="1200">0</b><span>Beneficiaries</span></div>
+    <div><b data-to="48">0</b><span>Programmes</span></div>
+    <div><b data-to="25">0</b><span>Locations</span></div>
+    <div><b data-to="12">0</b><span>Years of service</span></div>
+  </div></section>
+
+  <section id="gallery" class="sec wrap">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <button style="background-image:url(images/slide1.svg)" aria-label="Open image 1"></button>
+      <button style="background-image:url(images/slide2.svg)" aria-label="Open image 2"></button>
+      <button style="background-image:url(images/slide3.svg)" aria-label="Open image 3"></button>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="foot"><div class="wrap cols">
+  <div><h4>Contact</h4><p>Address line, City<br>Phone: 00000 00000<br>Email: info@example.com</p></div>
+  <div><h4>Quick links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a></div>
+  <div><h4>Follow</h4><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">Instagram</a></div>
+</div>
+<div class="copy">© <span id="yr"></span> Your Organisation Name. All rights reserved.</div></footer>
+
+<div class="lb" id="lb" hidden><button aria-label="Close">×</button><div></div></div>
+<button id="top" aria-label="Back to top" hidden>↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
